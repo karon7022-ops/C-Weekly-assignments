@@ -3,6 +3,7 @@ NAME: Aron Kipkoech Langat
 REG No: CT101/G/26629/25
 GROUP B: BSc Computer Science
 */
+
 #include <iostream>
 #include <string>
 using namespace std;
@@ -67,7 +68,7 @@ int main() {
     
     Nurse nurse("Nurse Wanjiku", 202, 60000, 15000);
 
-    // Demonstrate runtime polymorphism
+    // Demonstrating runtime polymorphism
     cout << "=== Doctor Details ===" << endl;
     staffPtr = &doc;
     staffPtr->displayDetails();
